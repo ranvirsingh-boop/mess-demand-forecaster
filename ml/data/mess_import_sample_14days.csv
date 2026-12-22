@@ -1,0 +1,57 @@
+service_date,meal_type,actual_headcount,total_prepared_kg,unserved_leftover_kg,plate_waste_kg,ran_short,is_unusual_day,notes,temp_mean_c,rainfall_mm,dish_names
+2026-12-08,breakfast,369,131.04,0.2,13.32,1,0,,25.0,0.0,Pongal; Medu Vada; Sambar; Filter Coffee
+2026-12-08,lunch,445,265.44,7.18,20.95,0,0,,25.0,0.0,Steamed Rice; Sambar; Bhindi Fry; Chapati; Curd
+2026-12-08,snacks,360,66.8,1.13,12.68,1,0,,25.0,0.0,Samosa; Masala Tea
+2026-12-08,dinner,416,230.88,22.72,23.05,0,0,,25.0,0.0,Chapati; Jeera Rice; Chana Masala; Mixed Veg Sabzi
+2026-12-09,breakfast,340,130.68,8.12,15.79,0,0,,25.7,1.9,Poha; Boiled Egg; Banana; Milk
+2026-12-09,lunch,466,256.48,0.07,15.57,1,0,,25.7,1.9,Steamed Rice; Dal Fry; Paneer Butter Masala; Chapati; Curd
+2026-12-09,snacks,293,71.0,10.71,14.09,0,0,,25.7,1.9,Bread Pakoda; Masala Tea
+2026-12-09,dinner,415,229.84,21.18,24.05,0,0,,25.7,1.9,Veg Pulao; Chapati; Kadai Veg; Raita
+2026-12-10,breakfast,356,132.84,9.73,13.26,0,0,,24.5,0.0,Masala Dosa; Sambar; Tomato Chutney; Filter Coffee
+2026-12-10,lunch,427,250.88,4.51,20.5,0,0,,24.5,0.0,Steamed Rice; Rasam; Aloo Matar; Chapati; Buttermilk
+2026-12-10,snacks,349,66.2,0.0,10.46,1,0,,24.5,0.0,Onion Pakoda; Masala Tea
+2026-12-10,dinner,451,226.72,1.2,17.94,0,0,,24.5,0.0,Chapati; Steamed Rice; Dal Makhani; Lauki Sabzi; Gulab Jamun
+2026-12-11,breakfast,319,129.6,10.47,15.91,0,0,,25.4,0.0,Upma; Kesari; Coconut Chutney; Filter Coffee
+2026-12-11,lunch,472,252.56,0.99,19.49,1,0,,25.4,0.0,Veg Biryani; Raita; Mirchi Salan; Papad
+2026-12-11,snacks,339,66.0,0.84,13.3,1,0,,25.4,0.0,Masala Maggi; Lemon Tea
+2026-12-11,dinner,409,227.76,9.02,21.69,0,0,,25.4,0.0,Chapati; Steamed Rice; Mixed Dal; Baingan Bharta
+2026-12-12,breakfast,365,118.8,0.86,13.46,1,0,,24.1,0.0,Aloo Paratha; Curd; Pickle; Masala Tea
+2026-12-12,lunch,426,237.44,0.85,25.54,1,0,,24.1,0.0,Steamed Rice; Dal Tadka; Gobi Manchurian; Chapati; Curd
+2026-12-12,snacks,328,61.6,0.92,11.9,1,0,,24.1,0.0,Grilled Sandwich; Cold Coffee
+2026-12-12,dinner,462,208.0,0.13,14.56,1,0,,24.1,0.0,Chapati; Fried Rice; Veg Manchurian; Ice Cream
+2026-12-13,breakfast,338,122.76,0.5,10.65,0,0,,24.8,0.0,Poori; Aloo Bhaji; Halwa; Filter Coffee
+2026-12-13,lunch,400,235.2,16.12,13.52,0,0,,24.8,0.0,Special Biryani; Paneer Tikka Masala; Raita; Payasam
+2026-12-13,snacks,243,57.8,7.79,12.63,0,0,,24.8,0.0,Biscuits; Masala Tea
+2026-12-13,dinner,327,210.08,40.06,19.23,0,0,,24.8,0.0,Chapati; Steamed Rice; Sambar; Poriyal
+2026-12-14,breakfast,284,134.64,32.54,16.24,0,1,Kitchen boiler maintenance - limited menu,27.0,0.0,Idli; Sambar; Coconut Chutney; Filter Coffee
+2026-12-14,lunch,374,251.44,42.91,17.85,0,1,Kitchen boiler maintenance - limited menu,27.0,0.0,Steamed Rice; Dal Tadka; Aloo Gobi; Chapati; Curd
+2026-12-14,snacks,282,70.0,12.4,15.89,0,1,Kitchen boiler maintenance - limited menu,27.0,0.0,Veg Puff; Masala Tea
+2026-12-14,dinner,389,223.08,22.57,13.92,0,1,Kitchen boiler maintenance - limited menu,27.0,0.0,Chapati; Steamed Rice; Rajma Masala; Cabbage Poriyal
+2026-12-15,breakfast,325,133.2,16.78,10.8,0,0,,26.2,0.0,Pongal; Medu Vada; Sambar; Filter Coffee
+2026-12-15,lunch,411,253.68,32.65,18.27,0,0,,26.2,0.0,Steamed Rice; Sambar; Bhindi Fry; Chapati; Curd
+2026-12-15,snacks,320,66.4,1.81,13.14,0,0,,26.2,0.0,Samosa; Masala Tea
+2026-12-15,dinner,382,228.8,33.01,22.74,0,0,,26.2,0.0,Chapati; Jeera Rice; Chana Masala; Mixed Veg Sabzi
+2026-12-16,breakfast,256,136.8,41.21,13.52,0,0,,23.9,20.8,Poha; Boiled Egg; Banana; Milk
+2026-12-16,lunch,386,260.96,49.7,15.42,0,0,,23.9,20.8,Steamed Rice; Dal Fry; Paneer Butter Masala; Chapati; Curd
+2026-12-16,snacks,270,67.2,15.14,15.04,0,0,,23.9,20.8,Bread Pakoda; Masala Tea
+2026-12-16,dinner,341,234.52,60.08,15.58,0,0,,23.9,20.8,Veg Pulao; Chapati; Kadai Veg; Raita
+2026-12-17,breakfast,193,95.4,24.92,6.3,0,0,,24.2,19.0,Masala Dosa; Sambar; Tomato Chutney; Filter Coffee
+2026-12-17,lunch,267,184.24,33.81,12.93,0,0,,24.2,19.0,Steamed Rice; Rasam; Aloo Matar; Chapati; Buttermilk
+2026-12-17,snacks,239,49.2,2.08,8.83,0,0,,24.2,19.0,Onion Pakoda; Masala Tea
+2026-12-17,dinner,286,162.24,14.4,10.25,0,0,,24.2,19.0,Chapati; Steamed Rice; Dal Makhani; Lauki Sabzi; Gulab Jamun
+2026-12-18,breakfast,171,92.88,33.55,7.23,0,0,,24.7,30.3,Upma; Kesari; Coconut Chutney; Filter Coffee
+2026-12-18,lunch,281,181.44,28.45,9.5,0,0,,24.7,30.3,Veg Biryani; Raita; Mirchi Salan; Papad
+2026-12-18,snacks,212,49.2,5.13,8.33,0,0,,24.7,30.3,Masala Maggi; Lemon Tea
+2026-12-18,dinner,241,166.4,36.72,12.18,0,0,,24.7,30.3,Chapati; Steamed Rice; Mixed Dal; Baingan Bharta
+2026-12-19,breakfast,255,117.0,22.21,9.42,0,0,,27.2,2.9,Aloo Paratha; Curd; Pickle; Masala Tea
+2026-12-19,lunch,298,235.2,65.32,16.82,0,0,,27.2,2.9,Steamed Rice; Dal Tadka; Gobi Manchurian; Chapati; Curd
+2026-12-19,snacks,243,60.6,13.59,9.43,0,0,,27.2,2.9,Grilled Sandwich; Cold Coffee
+2026-12-19,dinner,324,206.44,43.56,11.71,0,0,,27.2,2.9,Chapati; Fried Rice; Veg Manchurian; Ice Cream
+2026-12-20,breakfast,335,113.4,0.11,10.97,1,0,,24.1,0.0,Poori; Aloo Bhaji; Halwa; Filter Coffee
+2026-12-20,lunch,395,232.4,8.33,14.89,0,0,,24.1,0.0,Special Biryani; Paneer Tikka Masala; Raita; Payasam
+2026-12-20,snacks,225,61.4,16.43,12.32,0,0,,24.1,0.0,Biscuits; Masala Tea
+2026-12-20,dinner,329,202.8,27.12,19.39,0,0,,24.1,0.0,Chapati; Steamed Rice; Sambar; Poriyal
+2026-12-21,breakfast,305,133.92,28.31,13.61,0,0,,24.1,0.0,Idli; Sambar; Coconut Chutney; Filter Coffee
+2026-12-21,lunch,413,258.16,28.45,19.35,0,0,,24.1,0.0,Steamed Rice; Dal Tadka; Aloo Gobi; Chapati; Curd
+2026-12-21,snacks,286,69.0,13.37,15.46,0,0,,24.1,0.0,Veg Puff; Masala Tea
+2026-12-21,dinner,424,231.4,17.31,15.62,0,0,,24.1,0.0,Chapati; Steamed Rice; Rajma Masala; Cabbage Poriyal
