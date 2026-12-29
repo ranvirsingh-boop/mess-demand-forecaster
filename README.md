@@ -53,6 +53,14 @@ mess-demand-forecaster/
 docker compose up --build
 ```
 
+### Option C — Cloud Deployment (Render Blueprint)
+This repo includes [render.yaml](render.yaml) to deploy **PostgreSQL + FastAPI backend + React static site** in one Blueprint (Singapore region, closest to VIT Chennai):
+1. Go to [Render Blueprints](https://dashboard.render.com/blueprints) → **New Blueprint Instance**.
+2. Connect `ranvirsingh-boop/mess-demand-forecaster` and click **Apply**.
+3. If Render assigns different hostnames than `messpulse-api.onrender.com` / `messpulse-web.onrender.com`, update `VITE_API_URL` on `messpulse-web` (and redeploy) and `CORS_ORIGINS` on `messpulse-api`.
+
+*(Alternatively, deploy `frontend/` to Vercel using [frontend/vercel.json](frontend/vercel.json) and set `VITE_API_URL` to your backend URL.)*
+
 ## Demo Accounts
 | Role | Email | Password |
 |---|---|---|

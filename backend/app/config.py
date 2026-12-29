@@ -43,11 +43,17 @@ class Settings(BaseSettings):
 
     @property
     def resolved_database_url(self) -> str:
+        url = self.database_url.strip()
+        # Normalize Render/Railway postgres:// and postgresql:// URLs to SQLAlchemy psycopg3 driver
+        if url.startswith("postgres://"):
+            return "postgresql+psycopg://" + url[len("postgres://"):]
+        if url.startswith("postgresql://"):
+            return "postgresql+psycopg://" + url[len("postgresql://"):]
         # Resolve relative sqlite:///./data/mess.db against backend/ so cwd never splits DB files
-        if self.database_url.startswith("sqlite:///./"):
-            rel = self.database_url[len("sqlite:///./"):]
+        if url.startswith("sqlite:///./"):
+            rel = url[len("sqlite:///./"):]
             return f"sqlite:///{(BACKEND_ROOT / rel).as_posix()}"
-        return self.database_url
+        return url
 
 
 @lru_cache
